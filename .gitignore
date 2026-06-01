@@ -1,0 +1,25 @@
+# Configuration and secrets
+*.env
+config.yaml
+SOUL.md
+MEMORY.md
+USER.md
+
+# Hermes data
+.hermes/
+sessions/
+logs/
+
+# n8n data
+.n8n/
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
