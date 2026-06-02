@@ -66,8 +66,8 @@ Tailscale mesh VPN integration enables management from anywhere. Portable router
             │   Agent      │       │  Automation  │
             │              │       │   Engine     │
             │  ┌────────┐  │       └──────┬───────┘
-            │  │ Memory  │  │              │
-            │  │ Engine  │  │              │
+            │  │ Memory │  │              │
+            │  │ Engine │  │              │
             │  └────────┘  │              │
             └──────┬───────┘              │
                    │                      │
