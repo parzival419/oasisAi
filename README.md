@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/oasisai-banner.png" alt="OasisAI Banner" width="100%"/>
+  <img src="https://stageonecloudwebmedia.blob.core.windows.net/webdevmedia/oasisai-banner.png" alt="OasisAI Banner" width="100%"/>
 </p>
 
 <h1 align="center">OasisAI</h1>
