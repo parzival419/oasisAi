@@ -24,10 +24,6 @@ OasisAI is a fully self-hosted AI assistant that lives in Discord and manages re
 
 This isn't a chatbot wrapper. It's a working operations tool built to monitor, manage, and maintain servers and workstations across a network.
 
-<p align="center">
-  <img src="https://stageonecloudwebmedia.blob.core.windows.net/webdevmedia/during_run.jpg" alt="OasisAI Discord Demo" width="600"/>
-</p>
-
 ---
 
 ## Key Capabilities
@@ -127,13 +123,8 @@ OasisAI runs on a two-machine architecture. The **server node** handles the agen
 ## Screenshots
 
 <p align="center">
-  <img src="docs/assets/memory-recall.png" alt="Memory Recall" width="45%"/>
+   <img src="https://stageonecloudwebmedia.blob.core.windows.net/webdevmedia/during_run.jpg" alt="OasisAI Discord Demo" width="600"/>
   &nbsp;&nbsp;
-  <img src="docs/assets/discord-thread.png" alt="Discord Threading" width="45%"/>
-</p>
-
-<p align="center">
-  <em>Left: OasisAI recalling infrastructure details from persistent memory. Right: Automatic thread creation for organized conversations.</em>
 </p>
 
 ---
